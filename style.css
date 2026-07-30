@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+header {
+  background: #0d47a1;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+header h1 i {
+  color: #ffd54f;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-weight: bold;
+}
+
+nav a i {
+  margin-right: 6px;
+}
+
+nav a:hover {
+  color: #ffd54f;
+}
+
+.banner {
+  background: linear-gradient(135deg, #1565c0, #42a5f5);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.banner-icon {
+  font-size: 80px;
+  color: #ffd54f;
+  margin-bottom: 20px;
+}
+
+.banner h2 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+.banner button {
+  margin-top: 30px;
+  background: #ffd54f;
+  color: #0d47a1;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.banner button:hover {
+  background: #ffca28;
+}
+
+.estatisticas {
+  margin-top: -50px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.stat-card i {
+  font-size: 40px;
+  color: #1565c0;
+  margin-bottom: 15px;
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  color: #0d47a1;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.bg-light {
+  background: #eef4fb;
+}
+
+.section h2 {
+  color: #0d47a1;
+  margin-bottom: 30px;
+  border-left: 6px solid #1565c0;
+  padding-left: 12px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card-icon {
+  font-size: 45px;
+  color: #1565c0;
+  margin-bottom: 15px;
+}
+
+.destaque {
+  border-top: 5px solid #1565c0;
+}
+
+footer {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 35px 0;
+}
+
+footer i {
+  color: #ffd54f;
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0;
+  }
+
+  .banner h2 {
+    font-size: 2rem;
+  }
+
+  .banner-icon {
+    font-size: 60px;
+  }
+}

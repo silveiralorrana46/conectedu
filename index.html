@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConectaEdu - Portal Escolar</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="container header-content">
+    <h1><i class="fas fa-graduation-cap"></i> ConectaEdu</h1>
+
+    <nav>
+      <a href="#inicio"><i class="fas fa-house"></i> Início</a>
+      <a href="#noticias"><i class="fas fa-newspaper"></i> Notícias</a>
+      <a href="#eventos"><i class="fas fa-calendar-days"></i> Eventos</a>
+      <a href="#projetos"><i class="fas fa-flask"></i> Projetos</a>
+      <a href="#comunicados"><i class="fas fa-bullhorn"></i> Comunicados</a>
+    </nav>
+  </div>
+</header>
+
+<section id="inicio" class="banner">
+  <div class="container">
+    <i class="fas fa-school banner-icon"></i>
+    <h2>Portal Digital da Comunidade Escolar</h2>
+    <p>
+      Centralizando notícias, eventos, projetos acadêmicos e comunicados institucionais
+      do Colégio Estadual de Tempo Integral Professor Carlos Roberto Arléo Barbosa.
+    </p>
+
+    <button id="btnProjeto">
+      <i class="fas fa-circle-info"></i>
+      Conheça o Projeto
+    </button>
+  </div>
+</section>
+
+<section class="estatisticas">
+  <div class="container stats-grid">
+
+    <div class="stat-card">
+      <i class="fas fa-newspaper"></i>
+      <h3 id="totalNoticias">0</h3>
+      <p>Notícias</p>
+    </div>
+
+    <div class="stat-card">
+      <i class="fas fa-calendar-check"></i>
+      <h3>12</h3>
+      <p>Eventos</p>
+    </div>
+
+    <div class="stat-card">
+      <i class="fas fa-users"></i>
+      <h3>850+</h3>
+      <p>Estudantes</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="noticias" class="container section">
+  <h2><i class="fas fa-newspaper"></i> Últimas Notícias</h2>
+
+  <div class="cards" id="listaNoticias"></div>
+</section>
+
+<section id="eventos" class="section bg-light">
+  <div class="container">
+    <h2><i class="fas fa-calendar-days"></i> Próximos Eventos</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <i class="fas fa-flask card-icon"></i>
+        <h3>Feira Científica 2026</h3>
+        <p>
+          Exposição dos projetos científicos desenvolvidos pelos estudantes.
+        </p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-microphone card-icon"></i>
+        <h3>Seminário Territorial</h3>
+        <p>
+          Apresentação das pesquisas e projetos de educação profissional e tecnológica.
+        </p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-trophy card-icon"></i>
+        <h3>Mostra de Inovação</h3>
+        <p>
+          Evento voltado para empreendedorismo, tecnologia e inovação escolar.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="projetos" class="container section">
+  <h2><i class="fas fa-flask"></i> Projetos Acadêmicos</h2>
+
+  <div class="cards">
+
+    <div class="card destaque">
+      <i class="fas fa-graduation-cap card-icon"></i>
+      <h3>ConectaEdu</h3>
+      <p>
+        Portal digital para comunicação institucional e divulgação de notícias acadêmicas.
+      </p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-laptop-code card-icon"></i>
+      <h3>Desenvolvimento Web</h3>
+      <p>
+        Aplicação prática de HTML, CSS, JavaScript, PHP e banco de dados.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="comunicados" class="section bg-light">
+  <div class="container">
+    <h2><i class="fas fa-bullhorn"></i> Comunicados Institucionais</h2>
+
+    <div class="card">
+      <p>
+        <i class="fas fa-circle-exclamation"></i>
+        O calendário acadêmico atualizado encontra-se disponível para estudantes,
+        professores, gestores, pais e responsáveis.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p><i class="fas fa-copyright"></i> ConectaEdu 2026</p>
+    <p>
+      Colégio Estadual de Tempo Integral Professor Carlos Roberto Arléo Barbosa
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
